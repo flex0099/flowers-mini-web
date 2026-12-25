@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Qizil qirolicha atirgullari",
+    "category": "Atirgul",
+    "price": 240000,
+    "badge": "Xit savdo",
+    "image": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=80",
+    "description": "15 dona sara qizil Ekvador atirgullaridan yig'ilgan klassik va ehtirosli buket. Sevgi va hurmat izhori uchun eng yaxshi tanlov.",
+    "details": "15 dona atirgul • Balandligi 60 sm • Sovg'a o'rami"
+  },
+  {
+    "id": 2,
+    "name": "Bahor nafasi lolalari",
+    "category": "Lola",
+    "price": 145000,
+    "badge": "Yangi",
+    "image": "https://images.unsplash.com/photo-1520763185298-1b434c919f64?auto=format&fit=crop&w=800&q=80",
+    "description": "Yorqin pushti va qirmizi rangdagi 15 dona yangi golland lolalaridan tayyorlangan yengil bahoriy guldasta.",
+    "details": "15 dona lola • Balandligi 40 sm • Kraft qog'oz"
+  },
+  {
+    "id": 3,
+    "name": "Pushti orzu buketi",
+    "category": "Buket",
+    "price": 320000,
+    "badge": "Mashhur",
+    "image": "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=800&q=80",
+    "description": "Nafis pushti atirgullar, pionlar va evkalipt barglaridan uyg'unlikda tuzilgan mualliflik guldastasi.",
+    "details": "Mualliflik tarkibi • 21 dona gul • Atlas lenta"
+  },
+  {
+    "id": 4,
+    "name": "Monstera Deliciosa",
+    "category": "Xonaki o'simliklar",
+    "price": 185000,
+    "badge": "Parvarishi oson",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80",
+    "description": "Uy va ofis interyeriga tropik ko'rk bag'ishlovchi, havoni tozalaydigan yashil xonaki o'simlik.",
+    "details": "Keramik tuvakda • Balandligi 55 sm • Parvarish yo'riqnomasi"
+  },
+  {
+    "id": 5,
+    "name": "Mayin pushti atirgul",
+    "category": "Atirgul",
+    "price": 210000,
+    "badge": "Nafis",
+    "image": "https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=800&q=80",
+    "description": "Mayin och pushti rangdagi xushbo'y atirgullardan yig'ilgan romantik guldasta. Tug'ilgan kun va uchrashuvlar uchun juda mos.",
+    "details": "13 dona atirgul • Balandligi 55 sm • Nafis lenta"
+  },
+  {
+    "id": 6,
+    "name": "Quyoshli lolalar to'plami",
+    "category": "Lola",
+    "price": 120000,
+    "badge": "Qulay narx",
+    "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80",
+    "description": "Sariq, pushti va oq lolalarning yorqin uyg'unligi. Har qanday kunga iliq kayfiyat va tabassum ulashadi.",
+    "details": "11 dona aralash lola • Balandligi 40 sm • Shaffof o'ram"
+  },
+  {
+    "id": 7,
+    "name": "Bog' ifori premium buketi",
+    "category": "Buket",
+    "price": 450000,
+    "badge": "Premium",
+    "image": "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80",
+    "description": "Mavsumiy bog' gullari, gortenziya va shoxli atirgullardan yaratilgan hashamatli va hajmli bayram buketi.",
+    "details": "25+ gul • Maxsus quti va karta • Bepul tabriknoma"
+  },
+  {
+    "id": 8,
+    "name": "Oq Phalaenopsis orxideya",
+    "category": "Xonaki o'simliklar",
+    "price": 290000,
+    "badge": "Eksklyuziv",
+    "image": "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=80",
+    "description": "Uzoq vaqt gullab turadigan oppoq orxideya. Zamonaviy minimalist tuvagi bilan sovg'a qilishga tayyor.",
+    "details": "2 shoxli • Dekorativ tuvak • Uzoq gullash davri"
+  },
+  {
+    "id": 9,
+    "name": "Oppoq atirgul klassikasi",
+    "category": "Atirgul",
+    "price": 265000,
+    "badge": "Klassika",
+    "image": "https://images.unsplash.com/photo-1455659817273-f96807779a8a?auto=format&fit=crop&w=800&q=80",
+    "description": "19 dona beg'ubor oq atirgullardan iborat nafis buket. Samimiy tilaklar va tantanali marosimlar uchun.",
+    "details": "19 dona oq atirgul • Balandligi 60 sm • Minimalist o'ram"
+  },
+  {
+    "id": 10,
+    "name": "Oq-pushti lola buketi",
+    "category": "Lola",
+    "price": 175000,
+    "badge": "Mavsumiy",
+    "image": "https://images.unsplash.com/photo-1527061011665-3652c757a4d4?auto=format&fit=crop&w=800&q=80",
+    "description": "Oq va nozik pushti lolalar uyg'unligidagi sokin, zamonaviy guldasta. Onalar va ustozlar uchun ajoyib tuhfa.",
+    "details": "17 dona lola • Balandligi 42 sm • Mat o'ram"
+  },
+  {
+    "id": 11,
+    "name": "Shafaq nuri buketi",
+    "category": "Buket",
+    "price": 360000,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1567696153798-9111f9cd3d0d?auto=format&fit=crop&w=800&q=80",
+    "description": "Shaftoli, qaymoqrang va olovrang gullardan yig'ilgan iliq kayfiyat beruvchi mualliflik kompozitsiyasi.",
+    "details": "19 dona sara gul • Tabiiy ko'katlar • Ipak lenta"
+  },
+  {
+    "id": 12,
+    "name": "Mini sukkulentlar to'plami",
+    "category": "Xonaki o'simliklar",
+    "price": 125000,
+    "badge": "Ish stoli uchun",
+    "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=800&q=80",
+    "description": "Kam sug'orishni talab qiluvchi 3 xil chiroyli sukkulent o'simliklari to'plami. Ish stoli va tokcha uchun ideal.",
+    "details": "3 dona tuvakda • Kam parvarish • Yorug'sevar"
+  }
+]
