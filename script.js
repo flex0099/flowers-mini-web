@@ -4,8 +4,8 @@
    Flowers Mini Web — Asosiy JavaScript (Katalog, Savat, Validatsiya, Telegram)
    ========================================================================== */
 
-/* Telegram buyurtmalari yuboriladigan username (o'zingiznikiga almashtiring) */
-const TELEGRAM_USERNAME = "flowers_mini_uz";
+/* Telegram buyurtmalari yuboriladigan username */
+const TELEGRAM_USERNAME = "abidjanovv";
 
 const CART_STORAGE_KEY = "flowers_mini_cart_v1";
 const THEME_STORAGE_KEY = "flowers_mini_theme_v1";
@@ -642,7 +642,12 @@ function handleOrderSubmit(event) {
   ];
 
   const telegramURL = `https://t.me/${TELEGRAM_USERNAME}?text=${encodeURIComponent(messageLines.join("\n"))}`;
-  window.open(telegramURL, "_blank", "noopener,noreferrer");
+  const tg = window.Telegram?.WebApp;
+  if (tg && tg.platform && tg.platform !== "unknown" && typeof tg.openTelegramLink === "function") {
+    tg.openTelegramLink(telegramURL);
+  } else {
+    window.open(telegramURL, "_blank", "noopener,noreferrer");
+  }
 
   showToast("Buyurtma matni Telegram uchun tayyorlandi!");
   form.reset();
@@ -829,6 +834,11 @@ function setupEventListeners() {
 
 /* Ilovani ishga tushirish */
 async function init() {
+  const tg = window.Telegram?.WebApp;
+  if (tg && tg.platform && tg.platform !== "unknown") {
+    tg.ready();
+    tg.expand();
+  }
   initTheme();
   $("#current-year").textContent = String(new Date().getFullYear());
   setDefaultDeliveryDate();
